@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,360 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <p class="header__logo">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+
+    <main class="cards content-width">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-start"
+            src="./images/start.webp"
+            alt="Пиксельный фургон под звёздным небом"
+          />
+          <span class="card__label">Интерес</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Это было самое начало пути. На этом этапе важно было проникнуться основами и
+            настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на
+            ваше будущее.
+          </p>
+          <p>
+            Сильнее всего мне запомнилась мелочь: я поменял текст в редакторе, обновил
+            страницу и увидел свои слова в браузере. После этого захотелось разобраться, как
+            устроена остальная страница.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-first-step"
+            src="./images/first-step.webp"
+            alt="Раскрытая тетрадь с чистой страницей рядом с клавиатурой"
+            loading="lazy"
+          />
+          <span class="card__label">Первый шаг</span>
+        </div>
+        <div class="card__content">
+          <p>
+            На первых этапах мы работали со страхами и сомнениями, которые часто испытывают
+            новички. Один из них — страх перед чистым листом. Это, конечно же, намного
+            сложнее, чем боязнь куска бумаги. Часто за этим ощущением скрываются более
+            глубокие вопросы: с чего начать? а вдруг будет слишком сложно? что, если я не
+            справлюсь?
+          </p>
+          <p>
+            Перед пустым index.html я немного завис. Тогда открыл макет и выписал, что вижу
+            сверху вниз: заголовок, картинка, абзац. Это и стало моей первой разметкой.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-doubt"
+            src="./images/doubt.webp"
+            alt="Увеличительное стекло перед строками кода на мониторе"
+            loading="lazy"
+          />
+          <span class="card__label">Сомнение</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Первый проект — позади! Но это всё ещё самое начало пути. Радость могла быстро
+            померкнуть и смениться ожиданием провала. Или вы, наоборот, могли вдохновиться
+            успехами и поверить в себя.
+          </p>
+          <p>
+            Один раз я долго менял отступ в CSS, а на странице вообще ничего не происходило.
+            Оказалось, в имени класса я пропустил букву. Теперь в таких случаях первым делом
+            смотрю в инструментах разработчика, применился ли стиль.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-alignment"
+            src="./images/alignment.webp"
+            alt="Линейка и наложенные друг на друга эскизы страницы"
+            loading="lazy"
+          />
+          <span class="card__label">Ещё пиксель</span>
+        </div>
+        <div class="card__content">
+          <p>
+            На этом этапе вы уже достаточно разбирались в основах вёрстки, чтобы понять, как
+            много ещё впереди. Вы могли попытаться погнаться за идеалом и понять, что он
+            недостижим. А, может, вы вовсе и не подвержены перфекционизму и вместо того, чтобы
+            сделать идеально, старались просто сделать.
+          </p>
+          <p>
+            Я двигал заголовок по пикселю и каждый раз был уверен, что теперь точно попал в
+            макет. Когда наложил макет поверх страницы, увидел, что ошибся с шириной всей
+            карточки. Одной правкой удалось поставить на место и заголовок, и картинку.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-support"
+            src="./images/support.webp"
+            alt="Два студента разбирают задачу за одним компьютером"
+            loading="lazy"
+          />
+          <span class="card__label">Поддержка</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Всё это время вы были не одиноки (хотя, возможно, иногда и чувствовали, что одни
+            против целого мира). Вас окружали одногруппники, команда сопровождения и просто
+            близкие люди, которым можно пожаловаться, если очередной макет просто так не
+            поддавался. Осваивать что-то новое легче, когда рядом есть единомышленники, не
+            правда ли?
+          </p>
+          <p>
+            В чате курса кто-то спросил ровно про то, на чём я сам застрял. Было приятно
+            понять, что я не один такой. В следующий раз я уже сам решился задать вопрос и
+            приложил скриншот.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-layout"
+            src="./images/layout.webp"
+            alt="Один макет на экранах телефона и настольного компьютера"
+            loading="lazy"
+          />
+          <span class="card__label">Другой подход</span>
+        </div>
+        <div class="card__content">
+          <p>
+            На этом курсе вы постоянно решали разные задачи. В какой-то момент вам могло
+            показаться, что решения просто иссякли. Значит, пришло время посмотреть на задачу
+            под другим углом.
+          </p>
+          <p>
+            На узком экране у меня расползалась целая секция. Я оставил в ней одну карточку с
+            длинным заголовком. Так стало видно, какой элемент тянет страницу вширь, и я смог
+            поправить его отдельно.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-break"
+            src="./images/break.webp"
+            alt="Горячая кружка и записка на блокноте у окна"
+            loading="lazy"
+          />
+          <span class="card__label">Передышка</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Во время учёбы часто возникает чувство, когда не знаешь, за что хвататься. Вроде и
+            проектную пора сдавать, и задачи хочется порешать, и в теории получше разобраться,
+            и жизнь не забыть пожить. В такие моменты очень нужна концентрация. Вспомните,
+            откуда вы её черпали.
+          </p>
+          <p>
+            Под конец спринта я поймал себя на том, что меняю одни и те же две строчки по
+            кругу. Перед перерывом записал, что именно хочу исправить. Когда вернулся, эта
+            короткая заметка помогла продолжить с того же места.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__picture">
+          <img
+            class="card__image image-confidence"
+            src="./images/confidence.webp"
+            alt="Красное пиксельное сердце на экране компьютера"
+            loading="lazy"
+          />
+          <span class="card__label">Уже увереннее</span>
+        </div>
+        <div class="card__content">
+          <p>
+            Сейчас вы уже очень много знаете о вёрстке. Но это только начало. Во-первых,
+            впереди ещё много материала про «красотищу». Во-вторых, с окончанием курса учёба
+            не заканчивается. Вёрстка — это целый мир. И этот мир постоянно меняется. Познать
+            его полностью не получится, но это тот случай, когда важен сам процесс познания.
+            Ведь часто путь — и есть результат.
+          </p>
+          <p>
+            Теперь, когда смотрю на кнопку Like, я могу объяснить, что в ней за что отвечает:
+            форма сердца задана в SVG, движение — в CSS, а класс переключает скрипт. В начале
+            курса я бы просто сказал: «Нажимаешь, и она краснеет».
+          </p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Переключить лайк">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" d="M26 21H27V18H30V21H27V24H24V27H21V30H18V27H15V24H18V27H21V24H24V21ZM8 18H6V9H9V6H18V9H9V18H12V21H15V24H12V21H9V18ZM30 9H21V12H18V9H21V6H30ZM30 9H33V18H30Z" />
+                  <path class="main-body" fill="transparent" d="M15 22V21H12V18H9V15H12V12H15V9H18V15H15V18H18V21H21V18H24V15H21V9H30V18H27V21H24V24H21V27H18V24H15ZM9 11V9H12V12H9Z" />
+                  <path class="core" fill="transparent" d="M21 14V15H24V18H21V21H18V18H15V15H18V12H21Z" />
+                </g>
+                <path class="sparks" fill="var(--like-color)" d="M19 36H18V33H21V36ZM38 16H36V13H39V16ZM0 15V13H3V16H0ZM10 27H12V30H9V27ZM34 3H36V6H33V3ZM5 3H6V6H3V3ZM24 2V0H27V3H24ZM29 27H30V30H27V27ZM15 1V3H12V0H15Z" />
+              </svg>
+            </button>
+            <button type="button" class="button card__like-button">
+              <span class="button__text">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+      <button
+        type="button"
+        class="button save-button"
+        onclick="document.getElementById('save-dialog').showModal()"
+      >
+        <svg class="save-button__icon" width="21" height="21" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+
+    <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-title">
+      <svg width="39" height="39" aria-hidden="true">
+        <use href="./svg/floppy.svg#floppy"></use>
+      </svg>
+      <p id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+      <form class="dialog__form" method="dialog">
+        <button class="button dialog__button" autofocus>
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
   </body>
 </html>
